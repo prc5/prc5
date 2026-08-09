@@ -17,3 +17,21 @@
   <a href="https://bsky.app/profile/maciejpyrc.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
   <a href="https://bettertyped.com"><img src="https://img.shields.io/badge/BetterTyped-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
+
+<br />
+
+<p align="center">
+  <a href="https://hype-stack.dev">
+    <img src="./assets/hype-stack.png" alt="Ship your next app with Hype Stack" width="100%" />
+  </a>
+</p>
+
+<br />
+
+<h3 align="center">?? Sponsors</h3>
+
+<p align="center">
+  <a href="https://github.com/sponsors/prc5">
+    <img src="https://raw.githubusercontent.com/prc5/sponsors/main/packages/all/sponsorkit/sponsors.svg" alt="Sponsors" width="830" />
+  </a>
+</p>
