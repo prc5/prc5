@@ -28,7 +28,7 @@
 
 <br />
 
-<h3 align="center">?? Sponsors</h3>
+<h3 align="center">💖 Sponsors</h3>
 
 <p align="center">
   <a href="https://github.com/sponsors/prc5">
