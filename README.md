@@ -5,9 +5,9 @@
 <h3 align="center">Building products and OSS libraries used by millions every week.</h3>
 
 <p align="center">
-  ? <a href="https://hype-stack.dev">Hype-Stack.dev</a><br/>
-  ? <a href="https://github.com/BetterTyped/hyper-fetch">HyperFetch</a> (1.3k stars)<br/>
-  ?? <a href="https://github.com/BetterTyped/react-zoom-pan-pinch">react-zoom-pan-pinch</a> (+2M/week)
+  ⭐ <a href="https://hype-stack.dev">Hype-Stack.dev</a><br/>
+  ⚡ <a href="https://github.com/BetterTyped/hyper-fetch">HyperFetch</a> (1.3k stars)<br/>
+  🔭 <a href="https://github.com/BetterTyped/react-zoom-pan-pinch">react-zoom-pan-pinch</a> (+2M/week)
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 <br />
 
-<h3 align="center">?? Sponsors</h3>
+<h3 align="center">💖 Sponsors</h3>
 
 <p align="center">
   <a href="https://github.com/sponsors/prc5">
