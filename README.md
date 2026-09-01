@@ -23,7 +23,7 @@
 <br />
 
 <p align="center">
-  <a href="https://hype-stack.dev">
+  <a href="https://github.com/BetterTyped/hype-stack">
     <img src="./assets/hype-stack.png" alt="Ship your next app with Hype Stack" width="100%" />
   </a>
 </p>
