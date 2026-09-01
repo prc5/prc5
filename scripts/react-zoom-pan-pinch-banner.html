@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 1034px;
+        height: 199px;
+        background: transparent;
+      }
+
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* Beveled ring: light along the top edge, dark along the bottom, so the
+         frame reads as a raised 3D lip rather than a flat stroke. */
+      .card {
+        position: relative;
+        width: 1034px;
+        height: 199px;
+        border-radius: 46px;
+        padding: 7px;
+        background: linear-gradient(
+          168deg,
+          #ffffff 0%,
+          #e2e8f0 8%,
+          #cbd5e1 24%,
+          #94a3b8 48%,
+          #475569 74%,
+          #1e293b 100%
+        );
+        box-shadow:
+          inset 0 3px 1px rgba(255, 250, 242, 0.9),
+          inset 0 -3px 2px rgba(62, 20, 4, 0.95),
+          inset 3px 0 2px rgba(240, 245, 255, 0.35),
+          inset -3px 0 2px rgba(15, 23, 42, 0.7);
+      }
+
+      .card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        border-radius: 39px;
+        overflow: hidden;
+        background: #0b0e14;
+        display: flex;
+        align-items: flex-start;
+        padding: 22px 27px;
+        box-shadow:
+          inset 0 4px 7px rgba(0, 0, 0, 0.98),
+          inset 0 -3px 6px rgba(186, 230, 253, 0.2),
+          inset 0 0 0 1px rgba(186, 230, 253, 0.2);
+      }
+
+      /* Ambient light washes, echoing the orange/blue of the Hype Stack mark */
+      .glow {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(70px);
+        pointer-events: none;
+      }
+
+      .glow-orange {
+        width: 460px;
+        height: 300px;
+        top: -160px;
+        left: 150px;
+        background: rgba(125, 211, 252, 0.26);
+      }
+
+      .glow-amber {
+        width: 300px;
+        height: 220px;
+        bottom: -140px;
+        left: -60px;
+        background: rgba(148, 163, 184, 0.14);
+      }
+
+      .glow-blue {
+        width: 520px;
+        height: 340px;
+        top: -150px;
+        right: -170px;
+        background: rgba(99, 102, 241, 0.22);
+        filter: blur(110px);
+      }
+
+      .content {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+      }
+
+      .left {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+      }
+
+      .text-col {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .icon {
+        width: 88px;
+        height: 88px;
+        object-fit: contain;
+        flex-shrink: 0;
+      }
+
+      .headline {
+        font-size: 28px;
+        line-height: 38px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+        white-space: nowrap;
+        margin-bottom: 9px;
+      }
+
+      .hype {
+        background: linear-gradient(180deg, #ffffff 0%, #bae6fd 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .stack {
+        background: linear-gradient(180deg, #bae6fd 0%, #38bdf8 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .subcopy {
+        font-size: 19px;
+        font-weight: 400;
+        line-height: 28px;
+        color: #d5d9e2;
+      }
+
+      .right {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-shrink: 0;
+        white-space: nowrap;
+      }
+
+      .cta {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: 52px;
+        padding: 0 26px;
+        border-radius: 10px;
+        background: linear-gradient(100deg, #cbd5e1 0%, #f1f5f9 100%);
+        box-shadow: 0 8px 24px rgba(203, 213, 225, 0.35);
+        color: #0b0e14;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+      }
+
+      .cta svg {
+        width: 19px;
+        height: 19px;
+        flex-shrink: 0;
+      }
+
+      .note {
+        margin-top: 15px;
+        font-size: 14px;
+        font-weight: 400;
+        color: #7e8595;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-inner">
+        <div class="glow glow-orange"></div>
+        <div class="glow glow-amber"></div>
+        <div class="glow glow-blue"></div>
+
+        <div class="content">
+          <div class="left">
+            <img class="icon" src="rzpp-icon.png" alt="" />
+            <div class="text-col">
+              <div class="headline">
+                Zoom anything with <span class="hype">react-zoom-</span><span class="stack">pan-pinch</span>
+              </div>
+              <div class="subcopy">
+                Smooth zooming and panning for any React component.<br />
+                Touch, mouse and wheel, all handled for you.
+              </div>
+            </div>
+          </div>
+
+          <div class="right">
+            <div class="cta">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              STAR ON GITHUB
+            </div>
+            <div class="note">Open source under MIT.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
