@@ -36,7 +36,7 @@
 
 <p align="center">
   <a href="https://github.com/BetterTyped/react-zoom-pan-pinch">
-    <img src="./assets/react-zoom-pan-pinch.png" alt="Zoom anything with react-zoom-pan-pinch" width="100%" />
+    <img src="./assets/react-zoom-pan-pinch.png" alt="Pinch. Pan. Zoom. react-zoom-pan-pinch makes any component zoomable." width="100%" />
   </a>
 </p>
 
