@@ -7,7 +7,7 @@
 <!-- Live badges: stars from GitHub and last month's npm downloads, rendered by
      the portfolio backend (apps/backend, /portfolio/badge.svg) and refreshed hourly. -->
 <p align="center">
-  <a href="https://hype-stack.dev"><img src="https://api.maciejpyrc.com/portfolio/badge.svg?label=Hype%20Stack&icon=hype-stack&color=f97316&packages=%40hype-stack%2Fcli&repo=BetterTyped%2Fhype-stack" alt="Hype Stack" height="32" /></a>
+  <a href="https://github.com/BetterTyped/hype-stack"><img src="https://api.maciejpyrc.com/portfolio/badge.svg?label=Hype%20Stack&icon=hype-stack&color=f97316&packages=%40hype-stack%2Fcli&repo=BetterTyped%2Fhype-stack" alt="Hype Stack" height="32" /></a>
   <a href="https://github.com/BetterTyped/hyper-fetch"><img src="https://api.maciejpyrc.com/portfolio/badge.svg?label=HyperFetch&icon=zap&color=fbc646&packages=%40hyper-fetch%2Fcore%2C%40hyper-fetch%2Freact%2C%40hyper-fetch%2Fsockets&repo=BetterTyped%2Fhyper-fetch" alt="HyperFetch" height="32" /></a>
   <a href="https://github.com/BetterTyped/react-zoom-pan-pinch"><img src="https://api.maciejpyrc.com/portfolio/badge.svg?label=react-zoom-pan-pinch&icon=pinch&color=38bdf8&packages=react-zoom-pan-pinch&repo=BetterTyped%2Freact-zoom-pan-pinch" alt="react-zoom-pan-pinch" height="32" /></a>
 </p>
